@@ -1,0 +1,11 @@
+name: diabetes-prediction-env
+dependencies:
+  - python=3.8
+  - scikit-learn
+  - xgboost
+  - numpy
+  - pandas
+  - joblib
+  - pip:
+    - azureml-core
+    - azureml-defaults
